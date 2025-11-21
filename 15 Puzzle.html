@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+
+<!--
+Bootstrap used
+https://getbootstrap.com/docs/4.0/layout/grid
+https://getbootstrap.com/docs/4.0/layout/overview
+
+Html links
+https://www.w3schools.com/howto/howto_css_fullscreen_video.asp
+
+Background video used
+https://www.youtube.com/watch?v=qPbS_mBFAkg
+-->
+
+<html>
+    <header>
+        <title>15 Puzzle</title>
+        <link rel="stylesheet" href="stylesheet15Puzzle.css">
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.0.0/dist/css/bootstrap.min.css" integrity="sha384-Gn5384xqQ1aoWXA+058RXPxPg6fy4IWvTNh0E263XmFcJlSAwiGgFAW/dAiS6JXm" crossorigin="anonymous">
+        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    </header>
+
+    <body>
+        <video autoplay muted loop id="fallingStars">
+            <source src="falling_stars.mp4" type="video/mp4" alt="Falling Stars">
+        </video>
+
+        <h1 id="title">15 Puzzle Game</h1>
+        <script src="15PuzzleJS.js"></script>
+        <hr>
+        <h3 id="winTracker">Current number of correct tiles: 0</h3>
+        <h3 id="winCounter">Number of wins: 0 </h3>
+        <h3 id="pastScores">Past scores: </h3>
+        <div class="container">
+            <div class="row justify-content-center" id="row-top">
+                <div class="col-sm top left"  id="1" onclick="play(1)"> </div>
+                <div class="col-sm top" id="2" onclick="play(2)"> </div>
+                <div class="col-sm top" id="3" onclick="play(3)"> </div>
+                <div class="col-sm top right" id="4" onclick="play(4)"> </div>
+            </div>
+            <div class="row justify-content-center" id="row-middle">
+                <div class="col-sm left" id="5" onclick="play(5)"> </div>
+                <div class="col-sm" id="6" onclick="play(6)"> </div>
+                <div class="col-sm" id="7" onclick="play(7)"> </div>
+                <div class="col-sm right" id="8" onclick="play(8)"> </div>
+            </div>
+            <div class="row justify-content-center" id="row-middle">
+                <div class="col-sm left" id="9" onclick="play(9)"> </div>
+                <div class="col-sm" id="10" onclick="play(10)"> </div>
+                <div class="col-sm" id="11" onclick="play(11)"> </div>
+                <div class="col-sm right" id="12" onclick="play(12)"> </div>
+            </div>
+            <div class="row justify-content-center" id="row-bottom">
+                <div class="col-sm bot left" id="13" onclick="play(13)"> </div>
+                <div class="col-sm bot" id="14" onclick="play(14)"> </div>
+                <div class="col-sm bot" id="15" onclick="play(15)"> </div>
+                <div class="col-sm bot right" id="16" onclick="play(16)"> </div>
+            </div>
+            <div class="row justify-content-center">
+                <div class="col-xl">
+                    <hr>
+                    <button id="newGameButton" type="button" onclick="newGame()">New Game</button>
+                </div>
+            </div>
+        </div>
+
+        <script src="https://code.jquery.com/jquery-3.2.1.slim.min.js" integrity="sha384-KJ3o2DKtIkvYIK3UENzmM7KCkRr/rE9/Qpg6aAZGJwFDMVNA/GpGFF93hXpG5KkN" crossorigin="anonymous"></script>
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.0.0/dist/js/bootstrap.min.js" integrity="sha384-JZR6Spejh4U02d8jOt6vLEHfe/JQGiRRSQQsmfFWpi1MquVdAyjUar5+76PVCmYl" crossorigin="anonymous"></script>
+    </body>
+
+    <footer>
+        <hr>
+        <p id="credit">*Made by Arthur Couture</p>
+    </footer>
+
+</html>

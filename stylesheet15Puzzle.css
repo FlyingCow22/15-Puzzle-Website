@@ -1,0 +1,105 @@
+#fallingStars {
+    position: fixed;
+    right: 0;
+    bottom: 0;
+    min-width: 100%;
+    min-height: 100%;
+    z-index: -1;
+}
+
+#row-top
+{
+    border-top: 3px solid rgb(1, 164, 175);
+    border-left: 3px solid rgb(1, 164, 175);
+    border-right: 3px solid rgb(1, 164, 175);
+}
+#row-middle
+{
+    border-left: 3px solid rgb(1, 164, 175);
+    border-right: 3px solid rgb(1, 164, 175);
+}
+#row-bottom
+{
+    border-bottom: 3px solid rgb(1, 164, 175);
+    border-left: 3px solid rgb(1, 164, 175);
+    border-right: 3px solid rgb(1, 164, 175);    
+}
+
+.col-sm
+{ 
+    border: 1px solid rgb(1, 164, 175); 
+    text-align: center;
+    color:antiquewhite;
+    font-size: 30px;
+    height: 10vh;
+    font-family:'Times New Roman', Times, serif;
+}
+.col-sm:hover
+{
+    background-color: rgba(78, 78, 78, 0.7);
+}
+.col-xl
+{
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+    color:antiquewhite;
+    font-size: 20px;
+    height: 10vh;
+}
+
+#newGameButton
+{
+    background-color: transparent;
+    color: antiquewhite;
+    border-radius: 30%;
+}
+#newGameButton:hover
+{
+    border-color: rgb(1, 164, 175);
+}
+
+#title
+{
+    font-family:'Times New Roman', Times, serif;
+    text-align: center;
+    color:antiquewhite;
+}
+#credit
+{
+    font-family:'Times New Roman', Times, serif;
+    text-align: center;
+    font-style: italic;
+    color:antiquewhite;
+    vertical-align: bottom;
+}
+#winTracker
+{
+    font-family:'Times New Roman', Times, serif;
+    text-align: center;
+    color:antiquewhite;
+}
+#pastScores
+{
+    font-family:'Times New Roman', Times, serif;
+    text-align: center;
+    color:antiquewhite;
+}
+#winCounter
+{
+    font-family:'Times New Roman', Times, serif;
+    text-align:center;
+    color:antiquewhite;
+}
+
+.empty
+{
+    background-color:rgb(26, 128, 116, 0.6)
+}
+.correctPosition
+{
+    background-color: rgba(9, 198, 215, 0.3);
+}
+.incorrectPosition
+{
+
+}
